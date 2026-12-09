@@ -1,0 +1,728 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504pt" height="403.2pt" viewBox="0 0 504 403.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-08T23:14:36.458332</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 403.2 
+L 504 403.2 
+L 504 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 11.88 126.408 
+L 121.026522 126.408 
+L 121.026522 26.237422 
+L 11.88 26.237422 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_3">
+    <path d="M 11.88 126.408 
+L 11.88 26.237422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 121.026522 126.408 
+L 121.026522 26.237422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 11.88 126.408 
+L 121.026522 126.408 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 11.88 26.237422 
+L 121.026522 26.237422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <g id="patch_7">
+     <path d="M 16.245861 50.461967 
+L 97.318595 50.461967 
+Q 99.018595 50.461967 99.018595 48.761967 
+L 99.018595 40.261303 
+Q 99.018595 38.561303 97.318595 38.561303 
+L 16.245861 38.561303 
+Q 14.545861 38.561303 14.545861 40.261303 
+L 14.545861 48.761967 
+Q 14.545861 50.461967 16.245861 50.461967 
+z
+" style="fill: #2563eb"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="16.245861" y="46.719975" transform="rotate(-0 16.245861 46.719975)">Q4 estimate (15th)</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_8">
+     <path d="M 16.245861 69.494377 
+L 78.703595 69.494377 
+Q 80.403595 69.494377 80.403595 67.794377 
+L 80.403595 59.293713 
+Q 80.403595 57.593713 78.703595 57.593713 
+L 16.245861 57.593713 
+Q 14.545861 57.593713 14.545861 59.293713 
+L 14.545861 67.794377 
+Q 14.545861 69.494377 16.245861 69.494377 
+z
+" style="fill: #d97706"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="16.245861" y="65.752385" transform="rotate(-0 16.245861 65.752385)">Annual report*</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_9">
+     <path d="M 16.245861 88.526122 
+L 86.520939 88.526122 
+Q 88.220939 88.526122 88.220939 86.826122 
+L 88.220939 78.326122 
+Q 88.220939 76.626122 86.520939 76.626122 
+L 16.245861 76.626122 
+Q 14.545861 76.626122 14.545861 78.326122 
+L 14.545861 86.826122 
+Q 14.545861 88.526122 16.245861 88.526122 
+z
+" style="fill: #2563eb"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="16.245861" y="84.78413" transform="rotate(-0 16.245861 84.78413)">1099-NEC (31st)</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_10">
+     <path d="M 16.245861 107.559196 
+L 74.194611 107.559196 
+Q 75.894611 107.559196 75.894611 105.859196 
+L 75.894611 97.358532 
+Q 75.894611 95.658532 74.194611 95.658532 
+L 16.245861 95.658532 
+Q 14.545861 95.658532 14.545861 97.358532 
+L 14.545861 105.859196 
+Q 14.545861 107.559196 16.245861 107.559196 
+z
+" style="fill: #d97706"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="16.245861" y="103.817204" transform="rotate(-0 16.245861 103.817204)">Sales tax Q4*</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_11">
+     <path d="M 16.245861 126.591606 
+L 86.126486 126.591606 
+Q 87.826486 126.591606 87.826486 124.891606 
+L 87.826486 116.390942 
+Q 87.826486 114.690942 86.126486 114.690942 
+L 16.245861 114.690942 
+Q 14.545861 114.690942 14.545861 116.390942 
+L 14.545861 124.891606 
+Q 14.545861 126.591606 16.245861 126.591606 
+z
+" style="fill: #d97706"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="16.245861" y="122.849614" transform="rotate(-0 16.245861 122.849614)">Agent + permit*</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #0f172a" x="11.88" y="20.237422" transform="rotate(-0 11.88 20.237422)">Jan</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_12">
+    <path d="M 134.91 126.408 
+L 244.056522 126.408 
+L 244.056522 26.237422 
+L 134.91 26.237422 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4"/>
+   <g id="patch_13">
+    <path d="M 134.91 126.408 
+L 134.91 26.237422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 244.056522 126.408 
+L 244.056522 26.237422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 134.91 126.408 
+L 244.056522 126.408 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 134.91 26.237422 
+L 244.056522 26.237422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <g id="patch_17">
+     <path d="M 139.275861 50.461967 
+L 201.31922 50.461967 
+Q 203.01922 50.461967 203.01922 48.761967 
+L 203.01922 40.261303 
+Q 203.01922 38.561303 201.31922 38.561303 
+L 139.275861 38.561303 
+Q 137.575861 38.561303 137.575861 40.261303 
+L 137.575861 48.761967 
+Q 137.575861 50.461967 139.275861 50.461967 
+z
+" style="fill: #2563eb"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="139.275861" y="46.719975" transform="rotate(-0 139.275861 46.719975)">Receive 1099s</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #0f172a" x="134.91" y="20.237422" transform="rotate(-0 134.91 20.237422)">Feb</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_18">
+    <path d="M 257.94 126.408 
+L 367.086522 126.408 
+L 367.086522 26.237422 
+L 257.94 26.237422 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_5"/>
+   <g id="matplotlib.axis_6"/>
+   <g id="patch_19">
+    <path d="M 257.94 126.408 
+L 257.94 26.237422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 367.086522 126.408 
+L 367.086522 26.237422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 257.94 126.408 
+L 367.086522 126.408 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 257.94 26.237422 
+L 367.086522 26.237422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_9">
+    <g id="patch_23">
+     <path d="M 262.305861 62.365951 
+L 327.746564 62.365951 
+Q 329.446564 62.365951 329.446564 60.665951 
+L 329.446564 40.261303 
+Q 329.446564 38.561303 327.746564 38.561303 
+L 262.305861 38.561303 
+Q 260.605861 38.561303 260.605861 40.261303 
+L 260.605861 60.665951 
+Q 260.605861 62.365951 262.305861 62.365951 
+z
+" style="fill: #2563eb"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #ffffff" transform="translate(262.305861 47.570805)">S-corp election</text>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #ffffff" transform="translate(262.305861 57.773129)">deadline (15th)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #0f172a" x="257.94" y="20.237422" transform="rotate(-0 257.94 20.237422)">Mar</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_24">
+    <path d="M 380.97 126.408 
+L 490.116522 126.408 
+L 490.116522 26.237422 
+L 380.97 26.237422 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_7"/>
+   <g id="matplotlib.axis_8"/>
+   <g id="patch_25">
+    <path d="M 380.97 126.408 
+L 380.97 26.237422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 490.116522 126.408 
+L 490.116522 26.237422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 380.97 126.408 
+L 490.116522 126.408 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 380.97 26.237422 
+L 490.116522 26.237422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <g id="patch_29">
+     <path d="M 385.335861 50.461967 
+L 466.408595 50.461967 
+Q 468.108595 50.461967 468.108595 48.761967 
+L 468.108595 40.261303 
+Q 468.108595 38.561303 466.408595 38.561303 
+L 385.335861 38.561303 
+Q 383.635861 38.561303 383.635861 40.261303 
+L 383.635861 48.761967 
+Q 383.635861 50.461967 385.335861 50.461967 
+z
+" style="fill: #2563eb"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="385.335861" y="46.719975" transform="rotate(-0 385.335861 46.719975)">Q1 estimate (15th)</text>
+   </g>
+   <g id="text_12">
+    <g id="patch_30">
+     <path d="M 385.335861 69.494377 
+L 459.951251 69.494377 
+Q 461.651251 69.494377 461.651251 67.794377 
+L 461.651251 59.293713 
+Q 461.651251 57.593713 459.951251 57.593713 
+L 385.335861 57.593713 
+Q 383.635861 57.593713 383.635861 59.293713 
+L 383.635861 67.794377 
+Q 383.635861 69.494377 385.335861 69.494377 
+z
+" style="fill: #2563eb"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="385.335861" y="65.752385" transform="rotate(-0 385.335861 65.752385)">Form 1040 (15th)</text>
+   </g>
+   <g id="text_13">
+    <g id="patch_31">
+     <path d="M 385.335861 88.526787 
+L 443.284611 88.526787 
+Q 444.984611 88.526787 444.984611 86.826787 
+L 444.984611 78.326122 
+Q 444.984611 76.626122 443.284611 76.626122 
+L 385.335861 76.626122 
+Q 383.635861 76.626122 383.635861 78.326122 
+L 383.635861 86.826787 
+Q 383.635861 88.526787 385.335861 88.526787 
+z
+" style="fill: #d97706"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="385.335861" y="84.784794" transform="rotate(-0 385.335861 84.784794)">Sales tax Q1*</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #0f172a" x="380.97" y="20.237422" transform="rotate(-0 380.97 20.237422)">Apr</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_32">
+    <path d="M 11.88 252.816 
+L 121.026522 252.816 
+L 121.026522 152.645422 
+L 11.88 152.645422 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_9"/>
+   <g id="matplotlib.axis_10"/>
+   <g id="patch_33">
+    <path d="M 11.88 252.816 
+L 11.88 152.645422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 121.026522 252.816 
+L 121.026522 152.645422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 11.88 252.816 
+L 121.026522 252.816 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 11.88 152.645422 
+L 121.026522 152.645422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #0f172a" x="11.88" y="146.645422" transform="rotate(-0 11.88 146.645422)">May</text>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="patch_37">
+    <path d="M 134.91 252.816 
+L 244.056522 252.816 
+L 244.056522 152.645422 
+L 134.91 152.645422 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_11"/>
+   <g id="matplotlib.axis_12"/>
+   <g id="patch_38">
+    <path d="M 134.91 252.816 
+L 134.91 152.645422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 244.056522 252.816 
+L 244.056522 152.645422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 134.91 252.816 
+L 244.056522 252.816 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 134.91 152.645422 
+L 244.056522 152.645422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <g id="patch_42">
+     <path d="M 139.275861 176.869967 
+L 220.348595 176.869967 
+Q 222.048595 176.869967 222.048595 175.169967 
+L 222.048595 166.669303 
+Q 222.048595 164.969303 220.348595 164.969303 
+L 139.275861 164.969303 
+Q 137.575861 164.969303 137.575861 166.669303 
+L 137.575861 175.169967 
+Q 137.575861 176.869967 139.275861 176.869967 
+z
+" style="fill: #2563eb"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="139.275861" y="173.127975" transform="rotate(-0 139.275861 173.127975)">Q2 estimate (15th)</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #0f172a" x="134.91" y="146.645422" transform="rotate(-0 134.91 146.645422)">Jun</text>
+   </g>
+  </g>
+  <g id="axes_7">
+   <g id="patch_43">
+    <path d="M 257.94 252.816 
+L 367.086522 252.816 
+L 367.086522 152.645422 
+L 257.94 152.645422 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_13"/>
+   <g id="matplotlib.axis_14"/>
+   <g id="patch_44">
+    <path d="M 257.94 252.816 
+L 257.94 152.645422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 367.086522 252.816 
+L 367.086522 152.645422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 257.94 252.816 
+L 367.086522 252.816 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 257.94 152.645422 
+L 367.086522 152.645422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_18">
+    <g id="patch_48">
+     <path d="M 262.305861 176.869967 
+L 320.254611 176.869967 
+Q 321.954611 176.869967 321.954611 175.169967 
+L 321.954611 166.669303 
+Q 321.954611 164.969303 320.254611 164.969303 
+L 262.305861 164.969303 
+Q 260.605861 164.969303 260.605861 166.669303 
+L 260.605861 175.169967 
+Q 260.605861 176.869967 262.305861 176.869967 
+z
+" style="fill: #d97706"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="262.305861" y="173.127975" transform="rotate(-0 262.305861 173.127975)">Sales tax Q2*</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #0f172a" x="257.94" y="146.645422" transform="rotate(-0 257.94 146.645422)">Jul</text>
+   </g>
+  </g>
+  <g id="axes_8">
+   <g id="patch_49">
+    <path d="M 380.97 252.816 
+L 490.116522 252.816 
+L 490.116522 152.645422 
+L 380.97 152.645422 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_15"/>
+   <g id="matplotlib.axis_16"/>
+   <g id="patch_50">
+    <path d="M 380.97 252.816 
+L 380.97 152.645422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_51">
+    <path d="M 490.116522 252.816 
+L 490.116522 152.645422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_52">
+    <path d="M 380.97 252.816 
+L 490.116522 252.816 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_53">
+    <path d="M 380.97 152.645422 
+L 490.116522 152.645422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #0f172a" x="380.97" y="146.645422" transform="rotate(-0 380.97 146.645422)">Aug</text>
+   </g>
+  </g>
+  <g id="axes_9">
+   <g id="patch_54">
+    <path d="M 11.88 379.224 
+L 121.026522 379.224 
+L 121.026522 279.053422 
+L 11.88 279.053422 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_17"/>
+   <g id="matplotlib.axis_18"/>
+   <g id="patch_55">
+    <path d="M 11.88 379.224 
+L 11.88 279.053422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_56">
+    <path d="M 121.026522 379.224 
+L 121.026522 279.053422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_57">
+    <path d="M 11.88 379.224 
+L 121.026522 379.224 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_58">
+    <path d="M 11.88 279.053422 
+L 121.026522 279.053422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_21">
+    <g id="patch_59">
+     <path d="M 16.245861 303.277967 
+L 97.318595 303.277967 
+Q 99.018595 303.277967 99.018595 301.577967 
+L 99.018595 293.077303 
+Q 99.018595 291.377303 97.318595 291.377303 
+L 16.245861 291.377303 
+Q 14.545861 291.377303 14.545861 293.077303 
+L 14.545861 301.577967 
+Q 14.545861 303.277967 16.245861 303.277967 
+z
+" style="fill: #2563eb"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="16.245861" y="299.535975" transform="rotate(-0 16.245861 299.535975)">Q3 estimate (15th)</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #0f172a" x="11.88" y="273.053422" transform="rotate(-0 11.88 273.053422)">Sep</text>
+   </g>
+  </g>
+  <g id="axes_10">
+   <g id="patch_60">
+    <path d="M 134.91 379.224 
+L 244.056522 379.224 
+L 244.056522 279.053422 
+L 134.91 279.053422 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_19"/>
+   <g id="matplotlib.axis_20"/>
+   <g id="patch_61">
+    <path d="M 134.91 379.224 
+L 134.91 279.053422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_62">
+    <path d="M 244.056522 379.224 
+L 244.056522 279.053422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_63">
+    <path d="M 134.91 379.224 
+L 244.056522 379.224 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_64">
+    <path d="M 134.91 279.053422 
+L 244.056522 279.053422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_23">
+    <g id="patch_65">
+     <path d="M 139.275861 303.277967 
+L 197.224611 303.277967 
+Q 198.924611 303.277967 198.924611 301.577967 
+L 198.924611 293.077303 
+Q 198.924611 291.377303 197.224611 291.377303 
+L 139.275861 291.377303 
+Q 137.575861 291.377303 137.575861 293.077303 
+L 137.575861 301.577967 
+Q 137.575861 303.277967 139.275861 303.277967 
+z
+" style="fill: #d97706"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="139.275861" y="299.535975" transform="rotate(-0 139.275861 299.535975)">Sales tax Q3*</text>
+   </g>
+   <g id="text_24">
+    <g id="patch_66">
+     <path d="M 139.275861 322.309713 
+L 218.463986 322.309713 
+Q 220.163986 322.309713 220.163986 320.609713 
+L 220.163986 312.109713 
+Q 220.163986 310.409713 218.463986 310.409713 
+L 139.275861 310.409713 
+Q 137.575861 310.409713 137.575861 312.109713 
+L 137.575861 320.609713 
+Q 137.575861 322.309713 139.275861 322.309713 
+z
+" style="fill: #d97706"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="139.275861" y="318.56772" transform="rotate(-0 139.275861 318.56772)">Insurance renews*</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #0f172a" x="134.91" y="273.053422" transform="rotate(-0 134.91 273.053422)">Oct</text>
+   </g>
+  </g>
+  <g id="axes_11">
+   <g id="patch_67">
+    <path d="M 257.94 379.224 
+L 367.086522 379.224 
+L 367.086522 279.053422 
+L 257.94 279.053422 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_21"/>
+   <g id="matplotlib.axis_22"/>
+   <g id="patch_68">
+    <path d="M 257.94 379.224 
+L 257.94 279.053422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_69">
+    <path d="M 367.086522 379.224 
+L 367.086522 279.053422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_70">
+    <path d="M 257.94 379.224 
+L 367.086522 379.224 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_71">
+    <path d="M 257.94 279.053422 
+L 367.086522 279.053422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #0f172a" x="257.94" y="273.053422" transform="rotate(-0 257.94 273.053422)">Nov</text>
+   </g>
+  </g>
+  <g id="axes_12">
+   <g id="patch_72">
+    <path d="M 380.97 379.224 
+L 490.116522 379.224 
+L 490.116522 279.053422 
+L 380.97 279.053422 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_23"/>
+   <g id="matplotlib.axis_24"/>
+   <g id="patch_73">
+    <path d="M 380.97 379.224 
+L 380.97 279.053422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_74">
+    <path d="M 490.116522 379.224 
+L 490.116522 279.053422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_75">
+    <path d="M 380.97 379.224 
+L 490.116522 379.224 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_76">
+    <path d="M 380.97 279.053422 
+L 490.116522 279.053422 
+" style="fill: none; stroke: #94a3b8; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_27">
+    <g id="patch_77">
+     <path d="M 385.335861 303.277967 
+L 449.718048 303.277967 
+Q 451.418048 303.277967 451.418048 301.577967 
+L 451.418048 293.077303 
+Q 451.418048 291.377303 449.718048 291.377303 
+L 385.335861 291.377303 
+Q 383.635861 291.377303 383.635861 293.077303 
+L 383.635861 301.577967 
+Q 383.635861 303.277967 385.335861 303.277967 
+z
+" style="fill: #16a34a"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="385.335861" y="299.535975" transform="rotate(-0 385.335861 299.535975)">Year-end books</text>
+   </g>
+   <g id="text_28">
+    <g id="patch_78">
+     <path d="M 385.335861 322.310377 
+L 438.095626 322.310377 
+Q 439.795626 322.310377 439.795626 320.610377 
+L 439.795626 312.109713 
+Q 439.795626 310.409713 438.095626 310.409713 
+L 385.335861 310.409713 
+Q 383.635861 310.409713 383.635861 312.109713 
+L 383.635861 320.610377 
+Q 383.635861 322.310377 385.335861 322.310377 
+z
+" style="fill: #16a34a"/>
+    </g>
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #ffffff" x="385.335861" y="318.568385" transform="rotate(-0 385.335861 318.568385)">Collect W-9s</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #0f172a" x="380.97" y="273.053422" transform="rotate(-0 380.97 273.053422)">Dec</text>
+   </g>
+  </g>
+  <g id="text_30">
+   <text style="font-size: 8.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #0f172a" x="5.04" y="401.184" transform="rotate(-0 5.04 401.184)">Blue = federal (real dates).  Amber* = state/local (fictional Westland and Riverton).  Green = good habits.</text>
+  </g>
+ </g>
+</svg>
