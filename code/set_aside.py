@@ -21,6 +21,8 @@ BRACKETS_SINGLE = [            # (upper edge of bracket, rate)
 SS_WAGE_BASE = 184_500         # Social Security portion of SE tax stops here
 SE_FACTOR = 0.9235             # only 92.35% of net profit is subject to SE tax
 SS_RATE, MEDICARE_RATE = 0.124, 0.029
+ADDL_MEDICARE_RATE = 0.009     # Form 8959 Additional Medicare Tax (not half-deductible)
+ADDL_MEDICARE_THRESHOLD_SINGLE = 200_000
 QBI_RATE = 0.20
 QBI_THRESHOLD_SINGLE = 201_750  # below this, the simple 20% rule applies
 
@@ -36,7 +38,7 @@ def income_tax(taxable: float) -> float:
 
 
 def se_tax(profit: float, w2_wages: float = 0.0) -> float:
-    """Self-employment tax (Schedule SE) on net profit."""
+    """Regular self-employment tax (Schedule SE) on net profit."""
     base = max(profit, 0) * SE_FACTOR
     if base < 400:
         return 0.0
@@ -44,24 +46,35 @@ def se_tax(profit: float, w2_wages: float = 0.0) -> float:
     return min(base, ss_room) * SS_RATE + base * MEDICARE_RATE
 
 
+def additional_medicare_tax(profit: float, w2_wages: float = 0.0) -> float:
+    """Form 8959 Part II 0.9% Additional Medicare Tax on SE earnings above $200,000."""
+    base = max(profit, 0) * SE_FACTOR
+    if base < 400:
+        return 0.0
+    room = max(ADDL_MEDICARE_THRESHOLD_SINGLE - w2_wages, 0)
+    return max(base - room, 0) * ADDL_MEDICARE_RATE
+
+
 def estimate(profit: float, other_income: float = 0.0, w2_wages: float = 0.0) -> dict:
     """Rough federal tax on one year of business profit plus other income."""
     se = se_tax(profit, w2_wages)
-    half_se = se / 2
+    addl_med = additional_medicare_tax(profit, w2_wages)
+    half_se = se / 2                   # IRC § 164(f): only regular SE tax is half-deductible
     agi = profit + other_income - half_se
     before_qbi = max(agi - STANDARD_DEDUCTION_SINGLE, 0)
     qbi_base = max(profit - half_se, 0)
     if before_qbi <= QBI_THRESHOLD_SINGLE:
         qbi = min(QBI_RATE * qbi_base, QBI_RATE * before_qbi)
-        if profit >= 1_000:            # 2026+ minimum deduction (active QBI)
+        if qbi_base >= 1_000:          # 2026+ minimum deduction ($1,000+ active QBI)
             qbi = max(qbi, min(400, before_qbi))
     else:
         qbi = 0.0                      # above threshold: limits apply; see a CPA
     taxable = max(before_qbi - qbi, 0)
     inc = income_tax(taxable)
-    return {"profit": profit, "se_tax": se, "half_se": half_se, "agi": agi,
+    return {"profit": profit, "se_tax": se, "addl_medicare": addl_med,
+            "half_se": half_se, "agi": agi,
             "qbi": qbi, "taxable": taxable, "income_tax": inc,
-            "total": se + inc}
+            "total": se + addl_med + inc}
 
 
 def safe_harbor(this_year_total: float, prior_tax: float | None, prior_agi: float) -> float:
@@ -80,13 +93,17 @@ def main() -> None:
     p.add_argument("--prior-tax", type=float, default=11_400,
                    help="last year's total tax (Form 1040 'total tax' line)")
     p.add_argument("--prior-agi", type=float, default=96_000, help="last year's AGI")
+    p.add_argument("--w2-wages", type=float, default=0,
+                   help="W-2 Social Security / Medicare wages this year (caps SE SS tax)")
     p.add_argument("--withheld", type=float, default=0,
                    help="tax withheld from any W-2 job this year")
     a = p.parse_args()
 
-    r = estimate(a.profit, a.other)
+    r = estimate(a.profit, a.other, a.w2_wages)
     print(f"Net business profit          ${r['profit']:>10,.0f}")
     print(f"Self-employment tax          ${r['se_tax']:>10,.0f}")
+    if r["addl_medicare"] > 0:
+        print(f"Additional Medicare Tax      ${r['addl_medicare']:>10,.0f}")
     print(f"  deductible half of SE tax  ${r['half_se']:>10,.0f}")
     print(f"Adjusted gross income        ${r['agi']:>10,.0f}")
     print(f"QBI deduction (20%)          ${r['qbi']:>10,.0f}")
