@@ -1765,7 +1765,7 @@ Figures are 2026 federal numbers unless noted. They change yearly; check IRS.gov
 | Deduction for half of SE tax | 50% of SE tax | On Form 1040 |
 | Standard deduction | \$16,100 single, \$32,200 married filing jointly | |
 | QBI deduction | Up to 20% of QBI | Threshold \$201,750 single / \$403,500 joint; \$400 minimum with \$1,000+ active QBI |
-| Estimated tax safe harbor | 100% of last year's tax (110% if AGI over \$150,000), or 90% of this year's | Needed if you'll owe \$1,000+ |
+| Estimated tax safe harbor | 100% of last year's tax (110% if AGI over \$150,000, or \$75,000 if married filing separately), or 90% of this year's | Needed if you'll owe \$1,000+ |
 | Standard mileage rate | 72.5¢ per business mile | Keep a log |
 | Home office, simplified | \$5 per sq ft, up to 300 sq ft | Regular and exclusive use |
 | De minimis safe harbor | \$2,500 per item or invoice | Without audited financials |
