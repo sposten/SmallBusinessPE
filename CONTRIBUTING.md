@@ -1,6 +1,6 @@
 # Contributing to The "Pro Enough" Guide to Starting a Small Business
 
-Thanks for helping make this guide better! It's written for students and young engineers, so every fix you send helps someone who is just starting out.
+Thanks for helping make this guide better! It's written for engineers, creators, and tradespeople starting a small business, so every fix you send helps someone who is just starting out.
 
 ## The quickest ways to help
 
