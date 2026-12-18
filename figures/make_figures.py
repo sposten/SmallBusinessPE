@@ -93,7 +93,7 @@ def fig03_where_profit_goes():
     left = 0
     for name, v, c in parts:
         ax.barh([0], [v], left=left, color=c, label=f"{name}: ${v:,.0f}")
-        if v > 4_000:
+        if v > 6_000:
             ax.text(left + v / 2, 0, f"${v/1000:,.1f}k", ha="center", va="center", color="white", fontsize=11)
         left += v
     ax.set_xlim(0, 71_000)
@@ -170,7 +170,7 @@ def fig05_runway():
     ax.axhline(0, color=INK, lw=0.8)
     low = int(np.argmin(op_hist))
     ax.annotate(f"low point: ${op_hist[low]:,.0f}", xy=(low + 1, op_hist[low]),
-                xytext=(low + 2.2, op_hist[low] + 3_500), arrowprops={"arrowstyle": "->", "color": INK})
+                xytext=(1.4, 8_000), arrowprops={"arrowstyle": "->", "color": INK})
     ax.set_xticks(x, MONTHS)
     ax.yaxis.set_major_formatter(money_k)
     ax.set_ylabel("Balance")
