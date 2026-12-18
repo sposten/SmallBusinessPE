@@ -654,7 +654,7 @@ For meals and travel, write the business purpose and who was there on the receip
 
 #### How Long
 
-The IRS generally has **three years** from the date you filed to audit a return. That stretches to **six years** if you substantially understate income (by more than 25%), and there's no limit for fraud or a return that was never filed. Records for property (like equipment or a building) should be kept until the period of limitations expires for the year you **dispose** of it. Employment tax records: at least four years. Many accountants suggest keeping tax returns themselves forever and supporting records for at least seven years, which covers most situations comfortably. States have their own rules, often similar or a bit longer.
+The IRS generally has **three years** from the date you filed—or from the return's original due date (April 15) if you filed early (IRC § 6501(b)(1))—to audit a return. That stretches to **six years** if you substantially understate income (by more than 25%), and there's no limit for fraud or a return that was never filed. Records for property (like equipment or a building) should be kept until the period of limitations expires for the year you **dispose** of it. Employment tax records: at least four years. Many accountants suggest keeping tax returns themselves forever and supporting records for at least seven years, which covers most situations comfortably. States have their own rules, often similar or a bit longer.
 
 #### A System That Survives an Audit
 
