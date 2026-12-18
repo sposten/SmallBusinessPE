@@ -1812,12 +1812,12 @@ Figures are 2026 federal numbers unless noted. They change yearly; check IRS.gov
 - **AGI (Adjusted Gross Income):** Total income minus certain adjustments (like half of SE tax); used for many tax thresholds.
 - **AGPL (GNU Affero General Public License):** A copyleft license that also covers software offered to users over a network.
 - **Amazon, eBay, Etsy:** Large online marketplaces; as marketplace facilitators they collect sales tax on sales they handle.
-- **Annualized income installment method:** A way to compute estimated tax penalties based on when income was actually earned (Form 2210, Schedule AI).
 - **Annual report:** A periodic state filing that keeps an entity's information current and in good standing.
+- **Annualized income installment method:** A way to compute estimated tax penalties based on when income was actually earned (Form 2210, Schedule AI).
 - **Apache 2.0:** A permissive open-source license with an explicit patent grant.
-- **Apple Developer Program:** Apple's paid membership for distributing apps on the App Store.
 - **App Store Connect:** Apple's portal for submitting apps, signing agreements and setting up tax and banking.
 - **App Store Small Business Program:** Apple's program offering a 15% commission to developers with up to \$1 million in prior-year proceeds.
+- **Apple Developer Program:** Apple's paid membership for distributing apps on the App Store.
 - **Articles of organization:** The document filed with a state to create an LLC (also called a certificate of formation or organization).
 - **Assignment (of IP):** A written transfer of ownership of intellectual property from one party to another.
 - **Assumed name:** See DBA.
@@ -1859,9 +1859,9 @@ Figures are 2026 federal numbers unless noted. They change yearly; check IRS.gov
 
 - **Data safety form:** Google Play's required disclosure of an app's data practices.
 - **DBA (Doing Business As):** A registered name a business uses other than its legal name; also called an assumed, trade or fictitious name.
+- **De minimis safe harbor:** An election to deduct low-cost items (up to \$2,500 per item or invoice) immediately.
 - **Delaware:** A state whose corporate law and courts are favored by venture investors; common for C-corps.
 - **Demand letter:** A formal written request for payment before legal action.
-- **De minimis safe harbor:** An election to deduct low-cost items (up to \$2,500 per item or invoice) immediately.
 - **Depreciation:** Deducting the cost of an asset over its useful life.
 - **Designee clause:** An operating agreement provision naming who can act if the sole member can't.
 - **Disregarded entity:** A single-member LLC that the IRS ignores for income tax by default; its profit goes on the owner's return.
@@ -1922,15 +1922,15 @@ Figures are 2026 federal numbers unless noted. They change yearly; check IRS.gov
 - **Good standing:** Status of an entity that's current on state filings and fees.
 - **Google Play Console:** Google's portal for publishing Android apps on Google Play.
 - **GPL (GNU General Public License):** A widely used copyleft open-source license.
-- **Gross receipts test:** The average-annual-receipts test (\$32 million for 2026) that lets small businesses use the cash method and other simplifications.
 - **Gross receipts:** Total business income before expenses.
+- **Gross receipts test:** The average-annual-receipts test (\$32 million for 2026) that lets small businesses use the cash method and other simplifications.
 
 ### H
 
 - **hledger / Ledger / Beancount:** Plain-text, double-entry accounting tools.
 - **Hobby:** An activity not engaged in for profit; its income is taxable but its expenses aren't deductible.
-- **Home-occupation permit:** A local permit for running a business from a residence.
 - **Home office deduction:** Deduction for business use of part of a home (simplified or regular method).
+- **Home-occupation permit:** A local permit for running a business from a residence.
 
 ### I
 
@@ -2058,8 +2058,8 @@ Figures are 2026 federal numbers unless noted. They change yearly; check IRS.gov
 - **Tail coverage:** Insurance that extends a claims-made policy's reporting period after it ends.
 - **Taxpayer Advocate Service:** An independent IRS organization that helps taxpayers with unresolved problems.
 - **Terms of service (ToS):** The rules users agree to when using a product.
-- **Trademark:** A name, logo or slogan identifying the source of goods or services.
 - **Trade secret:** Valuable information protected by being kept secret.
+- **Trademark:** A name, logo or slogan identifying the source of goods or services.
 
 ### U
 
@@ -2079,8 +2079,8 @@ Figures are 2026 federal numbers unless noted. They change yearly; check IRS.gov
 ### W
 
 - **Wave:** Small-business accounting and invoicing software.
-- **Workers' compensation:** Insurance covering employee work injuries; required in most states once you have employees.
 - **Work made for hire:** Work whose copyright belongs to the employer or commissioning party by law (for contractors, only in certain categories and with a written agreement).
+- **Workers' compensation:** Insurance covering employee work injuries; required in most states once you have employees.
 
 
 ### X
