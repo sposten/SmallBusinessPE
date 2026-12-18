@@ -1511,8 +1511,8 @@ The output (shown in full in §18) estimates \$14,573 of federal tax for the yea
 | CPA planning session | \$1,200 | Mid-year; also reviewed her books |
 | Legal (contract review) | \$750 | |
 | Phone and internet (business share) | \$720 | 40% of the bills |
-| Books and courses | \$405 | |
-| State fees and registered agent | \$225 | |
+| Books and courses | \$370 | |
+| State fees, registered agent, and city permit | \$260 | \$100 LLC + \$125 agent + \$35 permit (§31) |
 | Payment processing fees | \$131 | On web sales |
 | **Total** | **\$13,500** | |
 
