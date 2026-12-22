@@ -1223,7 +1223,7 @@ A **D-U-N-S Number** is a nine-digit business identifier from Dun & Bradstreet. 
 #### Store Commissions and Payouts
 
 - Apple's **App Store Small Business Program** charges a reduced **15%** commission for developers who earned up to \$1 million in proceeds in the prior year (the standard rate is 30%). You have to **apply** to join it.
-- Google Play charges 15% on the first \$1 million of a developer's earnings each year, and rates on subscriptions are also 15%.
+- **Google Play** now splits its fee in the US, UK, EEA, Australia and Japan: **10%** on the first \$1 million you earn each year and on subscriptions, **plus 5%** if you use Google's own billing. Elsewhere it charges 15% on both. The first-\$1 million rate has required enrolling, so check that step in Google's help pages. Either way, plan on about 15% while you're small. Google plans to bring the new structure to more countries through 2027.
 - Payouts typically arrive about a month or more after the end of the sales period, so plan cash flow (§23).
 - Stores handle sales tax or VAT collection in many countries, including US states with marketplace facilitator laws (§16), and provide reports you'll use for your books. You'll need to fill in tax forms (a W-9 for a US entity) and banking details in each store's console.
 
